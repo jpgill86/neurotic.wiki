@@ -2,7 +2,7 @@
 
    https://github.com/jpgill86/neurotic/milestones
 
-2. In ``README.rst``, add a change log entry referencing each significant PR and issue.
+2. In ``README.rst``, add a change log entry referencing each notable PR and issue.
 
 3. In ``setup.py``, set ``IS_RELEASED = True`` and set the new version number.
 

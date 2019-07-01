@@ -16,20 +16,20 @@
 
 7. Build for distribution::
 
-    cd /d %LOCALROOT%\Users\Jeffrey\Documents\python-dev\neurotic\git-repo\neurotic
-    python setup.py sdist bdist_wheel
+       cd /d %LOCALROOT%\Users\Jeffrey\Documents\python-dev\neurotic\git-repo\neurotic
+       python setup.py sdist bdist_wheel
 
 8. Upload the build artifacts to PyPI's test server::
 
-    twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+       twine upload --repository-url https://test.pypi.org/legacy/ dist/*
 
 9. Verify the test release looks OK:
 
    https://test.pypi.org/project/neurotic/
 
-10. If all is well, upload to the official PyPI server (CANNOT BE UNDONE OR OVERWRITTEN)::
+10. If all is well, upload to the official PyPI server (**THIS CANNOT BE UNDONE OR OVERWRITTEN**)::
 
-    twine upload dist/*
+        twine upload dist/*
 
 11. Verify the official release looks OK:
 

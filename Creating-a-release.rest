@@ -27,7 +27,7 @@
 
    https://test.pypi.org/project/neurotic/
 
-10. If all is well, upload to the official PyPI server (**THIS CANNOT BE UNDONE OR OVERWRITTEN**)::
+10. If all is well, upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
 
         twine upload dist/*
 

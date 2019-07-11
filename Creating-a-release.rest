@@ -12,7 +12,7 @@
 
    https://travis-ci.com/jpgill86/neurotic
 
-6. Delete any old build directories called ``build`` and ``dist`` from your local machine.
+6. Delete any old build directories called ``build``, ``dist``, and ``neurotic.egg-info`` from your local machine.
 
 7. Build for distribution::
 

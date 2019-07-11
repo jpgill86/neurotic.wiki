@@ -14,11 +14,11 @@
 
 6. Delete any old build directories from your local machine::
 
-       rm -rf build/ dist/ neurotic.egg-info/
+       cd /d %LOCALROOT%\Users\Jeffrey\Documents\python-dev\neurotic\git-repo\neurotic
+       rm -rf build dist neurotic.egg-info
 
 7. Build for distribution::
 
-       cd /d %LOCALROOT%\Users\Jeffrey\Documents\python-dev\neurotic\git-repo\neurotic
        python setup.py sdist bdist_wheel
 
 8. Upload the build artifacts to PyPI's test server::

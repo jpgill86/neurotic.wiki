@@ -41,6 +41,10 @@
 
 13. Commit these changes with the message "After release" and push to GitHub.
 
-14. Close the milestone and create a new one for the next minor release:
+14. Create a GitHub release from the pushed tag containing the release notes:
+
+    https://github.com/jpgill86/neurotic/tags
+
+15. Close the milestone and create a new one for the next minor release:
 
     https://github.com/jpgill86/neurotic/milestones

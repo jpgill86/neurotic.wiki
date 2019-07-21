@@ -2,49 +2,57 @@
 
    https://github.com/jpgill86/neurotic/milestones
 
-2. In ``README.rst``, add a change log entry referencing each notable PR and issue.
+2. Create a branch called "release-X.X.X" using the real release number.
 
-3. In ``setup.py``, set ``IS_RELEASED = True`` and set the new version number.
+3. In the docs, add a change log entry referencing each notable PR and issue.
 
-4. Commit these changes with the message "Release X.X.X", add a git tag with the release number, and push both to GitHub.
+4. In ``setup.py``, set ``IS_RELEASED = True`` and set the new version number.
 
-5. Wait for all tests to pass:
+5. Commit these changes with the message "Release X.X.X" and open a pull request.
+
+6. Wait for all tests to pass:
 
    https://travis-ci.com/jpgill86/neurotic
 
-6. Delete any old build directories from your local machine::
+7. Merge the pull request, then verify that the new release notes built correctly:
+
+   https://neurotic.readthedocs.io/en/latest/releasenotes.html
+
+8. If all is well, tag the PR merge commit with the release number.
+
+9. Delete any old build directories from your local machine::
 
        cd /d %LOCALROOT%\Users\Jeffrey\Documents\python-dev\neurotic\git-repo\neurotic
        rm -rf build dist neurotic.egg-info
 
-7. Build for distribution::
+10. Build for distribution::
 
        python setup.py sdist bdist_wheel
 
-8. Upload the build artifacts to PyPI's test server::
+11. Upload the build artifacts to PyPI's test server::
 
        twine upload --repository-url https://test.pypi.org/legacy/ dist/*
 
-9. Verify the test release looks OK:
+12. Verify the test release looks OK:
 
-   https://test.pypi.org/project/neurotic/
+    https://test.pypi.org/project/neurotic/
 
-10. If all is well, upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
+13. If all is well, upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
 
         twine upload dist/*
 
-11. Verify the official release looks OK:
+14. Verify the official release looks OK:
 
     https://pypi.org/project/neurotic/
 
-12. In ``setup.py``, set ``IS_RELEASED = False`` and increment the version number to the next minor release.
+15. In ``setup.py``, set ``IS_RELEASED = False`` and increment the version number to the next micro release.
 
-13. Commit these changes with the message "After release" and push to GitHub.
+16. Commit these changes with the message "After release" and push to GitHub.
 
-14. Create a GitHub release from the pushed tag containing the release notes:
+17. Create a GitHub release from the pushed tag containing the release notes:
 
     https://github.com/jpgill86/neurotic/tags
 
-15. Close the milestone and create a new one for the next minor release:
+18. Close the milestone and create a new one for the next minor release:
 
     https://github.com/jpgill86/neurotic/milestones

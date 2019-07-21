@@ -8,7 +8,7 @@
 
 4. In ``setup.py``, set ``IS_RELEASED = True`` and set the new version number.
 
-5. Commit these changes with the message "Release X.X.X" and open a pull request.
+5. Commit these changes to the branch with the message "Release X.X.X" and open a pull request.
 
 6. Wait for all tests to pass:
 

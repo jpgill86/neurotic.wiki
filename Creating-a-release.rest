@@ -45,7 +45,7 @@
 
     https://pypi.org/project/neurotic/
 
-15. In ``setup.py``, set ``IS_RELEASED = False`` and increment the version number to the next micro release.
+15. In ``setup.py``, set ``IS_RELEASED = False`` and increment the version number to the next minor release.
 
 16. Commit these changes with the message "After release" and push to GitHub.
 

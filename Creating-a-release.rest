@@ -4,7 +4,7 @@
 
 2. Create a branch called "release-X.X.X" using the real release number.
 
-3. In the docs, add a change log entry referencing each notable PR and issue.
+3. In the docs, add a change log entry referencing each notable PR and issue (remember to add a link from ``releasenotes.rst``!)
 
 4. In ``setup.py``, set ``IS_RELEASED = True`` and set the new version number.
 

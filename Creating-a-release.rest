@@ -24,7 +24,7 @@
 
    https://readthedocs.org/projects/neurotic/versions/
 
-#. Delete any old build directories from your local machine::
+#. On your local machine, delete any old build directories::
 
        cd /d %LOCALROOT%\Users\Jeffrey\Documents\python-dev\neurotic\git-repo\neurotic
        rm -rf build dist neurotic.egg-info

@@ -18,7 +18,7 @@
 
    https://neurotic.readthedocs.io/en/latest/releasenotes.html
 
-#. If all is well, tag the PR merge commit with the release number.
+#. If all is well, tag the PR merge commit with the release number and push the tag to GitHub.
 
 #. Delete any old build directories from your local machine::
 

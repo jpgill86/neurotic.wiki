@@ -8,7 +8,7 @@
 
 #. In ``setup.py``, set ``IS_RELEASED = True`` and set the new version number.
 
-#. Commit these changes to the branch with the message "Release X.X.X" and open a pull request.
+#. Commit these changes to the branch with the message "Prepare release X.X.X" and open a pull request.
 
 #. Wait for all tests to pass:
 
@@ -31,7 +31,7 @@
 
    https://test.pypi.org/project/neurotic/
 
-#. If PyPI is OK, merge the pull request, then verify that the new release notes built correctly:
+#. If PyPI is OK, merge the pull request **with commit name "Release X.X.X"**, then verify that the new release notes built correctly:
 
    https://neurotic.readthedocs.io/en/latest/releasenotes.html
 

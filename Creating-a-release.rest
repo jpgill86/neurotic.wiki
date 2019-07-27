@@ -37,7 +37,7 @@
 
 #. If the docs are OK, tag the PR merge commit with the release number and push the tag to GitHub.
 
-#. Mark the new release as an active version on Read the Docs so that an archive of the docs for the current version is available in the future even after later releases:
+#. Mark the new release as an active version on Read the Docs so that an archive of the docs for the current version is available in the future even after later releases (this may be done automatically):
 
    https://readthedocs.org/projects/neurotic/versions/
 

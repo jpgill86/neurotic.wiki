@@ -31,7 +31,9 @@
 
    https://test.pypi.org/project/neurotic/
 
-#. If PyPI is OK, merge the pull request **with commit name "Release X.X.X"**, then verify that the new release notes built correctly:
+#. If PyPI is OK, merge the pull request **with commit name "Release X.X.X"**.
+
+#. Verify that the new release notes built correctly:
 
    https://neurotic.readthedocs.io/en/latest/releasenotes.html
 

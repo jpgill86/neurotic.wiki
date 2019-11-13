@@ -65,4 +65,4 @@
 
    https://github.com/jpgill86/neurotic/milestones
 
-#. conda-forge...
+#. TODO: update conda-forge

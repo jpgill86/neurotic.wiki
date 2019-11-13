@@ -64,3 +64,5 @@
 #. Close the milestone and create a new one for the next minor release:
 
    https://github.com/jpgill86/neurotic/milestones
+
+#. conda-forge...

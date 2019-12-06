@@ -85,6 +85,8 @@ Rebuilding for conda-forge
 
 #. Post ``@conda-forge-admin, please rerender`` in the pull request and wait for the bot to update the recipe.
 
+#. Make sure the checklist in the pull request's initial post is complete.
+
 #. Wait for all tests to pass:
 
    https://dev.azure.com/conda-forge/feedstock-builds/_build?definitionId=8417&_a=summary

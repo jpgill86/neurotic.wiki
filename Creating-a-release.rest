@@ -73,7 +73,11 @@ Rebuilding for conda-forge
 
 #. In your fork of `conda-forge/neurotic-feedstock <https://github.com/conda-forge/neurotic-feedstock>`__, create a branch called "build-X.X.X" using the real release number.
 
-#. Edit the feedstock's ``meta.yaml`` file by updating the version number, updating the sha256 (which can be obtained for the ``tar.gz`` file `here <https://pypi.org/project/neurotic/#files>`__), and by resetting the build number to 0.
+#. Edit the feedstock's ``meta.yaml`` file by:
+
+   #. updating the version number
+   #. updating the sha256 (which can be obtained for the ``tar.gz`` file `here <https://pypi.org/project/neurotic/#files>`__)
+   #. resetting the build number to 0
 
 #. If any other changes to the build recipe are required, make those now.
 

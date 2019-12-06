@@ -93,7 +93,7 @@ Rebuilding for conda-forge
 
 #. If tests are OK, merge the pull request.
 
-#. The new build will appear on Anaconda Cloud fairly quickly:
+#. The new build should appear on Anaconda Cloud fairly quickly:
 
    https://anaconda.org/conda-forge/neurotic/files
 

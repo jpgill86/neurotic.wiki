@@ -1,3 +1,6 @@
+Releasing to PyPI
+-----------------
+
 #. Gather closed issues and pull requests related to the release into a GitHub milestone:
 
    https://github.com/jpgill86/neurotic/milestones
@@ -64,6 +67,9 @@
 #. Close the milestone and create a new one for the next minor release:
 
    https://github.com/jpgill86/neurotic/milestones
+
+Rebuilding for conda-forge
+--------------------------
 
 #. In your fork of `conda-forge/neurotic-feedstock <https://github.com/conda-forge/neurotic-feedstock>`__, create a branch called "release-X.X.X" using the real release number.
 

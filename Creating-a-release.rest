@@ -78,3 +78,17 @@
 #. Wait for all tests to pass:
 
    https://dev.azure.com/conda-forge/feedstock-builds/_build?definitionId=8417&_a=summary
+
+#. If tests are OK, merge the pull request.
+
+#. The new build will appear on Anaconda Cloud fairly quickly:
+
+   https://anaconda.org/conda-forge/neurotic/files
+
+   but the index of the CDN that distributes the build may take a little longer to sync with it. The last time it was updated can be checked using this command:
+
+   ``curl https://conda-static.anaconda.org/conda-forge/rss.xml -s 2>&1 | head -10 | tail -1``
+
+   If this takes a very long time (many hours), you can post on Gitter to see if anyone is available to force the CDN's index to update:
+
+   https://gitter.im/conda-forge/conda-forge.github.io

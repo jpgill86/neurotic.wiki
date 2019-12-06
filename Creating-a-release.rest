@@ -65,4 +65,16 @@
 
    https://github.com/jpgill86/neurotic/milestones
 
-#. TODO: update conda-forge
+#. In your fork of `conda-forge/neurotic-feedstock <https://github.com/conda-forge/neurotic-feedstock>`__, create a branch called "release-X.X.X" using the real release number.
+
+#. Edit the feedstock's ``meta.yaml`` file by updating the version number, updating the sha256 (which can be obtained for the ``tar.gz`` file `here <https://pypi.org/project/neurotic/#files>`__), and by resetting the build number to 0.
+
+#. If any other changes to the build recipe are required, make those now.
+
+#. Commit these changes to the branch with the message "Build for release X.X.X", push the branch to GitHub, and open a pull request.
+
+#. Post ``@conda-forge-admin, please rerender`` in the pull request and wait for the bot to update the recipe.
+
+#. Wait for all tests to pass:
+
+   https://dev.azure.com/conda-forge/feedstock-builds/_build?definitionId=8417&_a=summary

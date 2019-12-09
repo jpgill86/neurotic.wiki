@@ -104,3 +104,19 @@ Rebuilding for conda-forge
    If this takes a very long time (many hours), you can post on Gitter to see if anyone is available to force the CDN's index to update:
 
    https://gitter.im/conda-forge/conda-forge.github.io
+
+Constructing installers
+-----------------------
+
+#. Update the `jpgill86/neurotic-constructor <https://github.com/jpgill86/neurotic-constructor>`__ recipe with the new version number, and any other required changes.
+
+#. Build an installer for the current platform::
+
+       cd neurotic-constructor
+       constructor
+
+#. Add the date to the installer (e.g., ``neurotic-1.2.0-2019.12.06-Windows-x86_64.exe``).
+
+#. Upload the installer to new release page:
+
+   https://github.com/jpgill86/neurotic/releases

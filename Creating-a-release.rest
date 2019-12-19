@@ -97,7 +97,11 @@ Rebuilding for conda-forge
 
    https://anaconda.org/conda-forge/neurotic/files
 
-   but the index of the CDN that distributes the build may take a little longer to sync with it. The last time it was updated can be checked using this command:
+   but the index of the CDN that distributes the build may take a little longer to sync with it. You can check to see if the new release is listed in the index with this command:
+
+   ``curl https://conda-static.anaconda.org/conda-forge/rss.xml -s 2>&1 | grep neurotic``
+
+   The last time the index was updated can be checked using this command:
 
    ``curl https://conda-static.anaconda.org/conda-forge/rss.xml -s 2>&1 | head -10 | tail -1``
 

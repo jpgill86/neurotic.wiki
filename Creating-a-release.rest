@@ -79,7 +79,7 @@ Rebuilding for conda-forge
    #. updating the sha256 (which can be obtained for the ``tar.gz`` file `here <https://pypi.org/project/neurotic/#files>`__)
    #. resetting the build number to 0
 
-#. If any other changes to the build recipe are required, make those now.
+#. If any other changes to the build recipe are required, such as updating the minimum versions of dependencies, make those now.
 
 #. Commit these changes to the branch with the message "Build for release X.X.X", push the branch to GitHub, and open a pull request.
 

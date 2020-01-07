@@ -46,7 +46,7 @@ Releasing to PyPI
 
    https://readthedocs.org/projects/neurotic/versions/
 
-#. If all is well, rebuild the package (to get post-merge ``git_revision``) and upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
+#. If all is well, rebuild the package (to get post-merge ``git_revision`` in ``version.py``) and upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
 
        rm -rf build dist neurotic.egg-info
        python setup.py sdist bdist_wheel

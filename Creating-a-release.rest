@@ -68,7 +68,7 @@ Releasing to PyPI
 
    https://github.com/jpgill86/neurotic/milestones
 
-Rebuilding for conda-forge
+Building for conda-forge
 --------------------------
 
 #. In your fork of `conda-forge/neurotic-feedstock <https://github.com/conda-forge/neurotic-feedstock>`__, create a branch called "build-X.X.X" using the real release number.
@@ -109,18 +109,23 @@ Rebuilding for conda-forge
 
    https://gitter.im/conda-forge/conda-forge.github.io
 
-Constructing installers
------------------------
+Building installers
+-------------------
 
 #. Update the `jpgill86/neurotic-constructor <https://github.com/jpgill86/neurotic-constructor>`__ recipe with the new version number, and any other required changes.
 
-#. Build an installer for the current platform::
+#. Update all three GitHub Actions workflows with the new version number.
 
-       cd neurotic-constructor
-       constructor
+#. Commit the changes to master and push to GitHub.
 
-#. Add the date to the installer (e.g., ``neurotic-1.2.0-2019.12.06-Windows-x86_64.exe``).
+#. Wait for the installers to be built automatically by GitHub Actions:
 
-#. Upload the installer to the new GitHub release page:
+   https://github.com/jpgill86/neurotic-constructor/actions
+
+#. Download all three installers (build artifacts).
+
+#. Add the date to each installer file name (e.g., ``neurotic-1.2.0-2019.12.06-Windows-x86_64.exe``).
+
+#. Upload the installers to the new GitHub release page:
 
    https://github.com/jpgill86/neurotic/releases

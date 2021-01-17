@@ -15,7 +15,7 @@ Releasing to PyPI
 
 #. Wait for all tests to pass:
 
-   https://travis-ci.com/jpgill86/neurotic
+   https://github.com/jpgill86/neurotic/actions?query=workflow%3Atests
 
 #. If tests are OK, do not merge yet, since you should first verify PyPI is happy with your changes. On your local machine, delete any old build directories::
 
